@@ -2,6 +2,8 @@
 
 An MCP (Model Context Protocol) server to compute personnel costs according to TV-L.
 
+Note: This is unfinished research software. Additional detailed testing is required before production use.
+
 ## Installation
 
 1. Clone this repository:
